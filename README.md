@@ -49,9 +49,8 @@ EOF
 # 启动开发服务器
 npm run dev
 
-浏览器访问：http://localhost:5173
-
-项目也同时上传了image文件
+# 浏览器访问：http://localhost:5173
+#项目也同时上传了image文件
 # 下载或克隆仓库
 git clone https://github.com/Rjjnb/web-ai-travel-planner.git
 cd web-ai-travel-planner
